@@ -1,0 +1,42 @@
+# Gradle / Android build
+.gradle/
+build/
+app/build/
+*/build/
+out/
+
+# Herramientas locales (JDK / SDK descargados en el proyecto)
+.toolchain/
+
+# Configuración local de Android Studio
+local.properties
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+
+# Binarios compilados
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Llaves y secretos: nunca al repositorio
+*.jks
+*.keystore
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+.env
+
+# Capturas y archivos personales de trabajo
+preview-*.png
+.tablet-*
+backup_*.txt
+restore_*.sh
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
