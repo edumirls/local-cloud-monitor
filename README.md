@@ -61,7 +61,7 @@ Requisitos: JDK 17 y Android SDK (compileSdk 37).
 
 ```bash
 git clone <url-de-este-repositorio>
-cd ssh-server-monitor
+cd local-cloud-monitor
 ./gradlew assembleDebug
 ```
 
