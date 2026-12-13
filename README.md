@@ -6,7 +6,7 @@ ni servicio adicional en el servidor: si puedes entrar por SSH, la app funciona.
 
 Desarrollada por **edumirls**.
 
-![Dashboard en tablet](docs/screenshots/dashboard-tablet.jpg)
+![Dashboard en tablet](dashboard-tablet.jpg)
 
 ## Características
 
@@ -32,10 +32,10 @@ Desarrollada por **edumirls**.
 ## Capturas
 
 <p>
-  <img src="docs/screenshots/lista-servidores.jpg" width="220" alt="Lista de servidores">
-  <img src="docs/screenshots/nuevo-servidor.jpg" width="220" alt="Agregar un servidor">
-  <img src="docs/screenshots/detalle-telefono.jpg" width="220" alt="CPU por núcleo, memoria y temperaturas">
-  <img src="docs/screenshots/apariencia.jpg" width="220" alt="Apariencia y tarjetas">
+  <img src="lista-servidores.jpg" width="220" alt="Lista de servidores">
+  <img src="nuevo-servidor.jpg" width="220" alt="Agregar un servidor">
+  <img src="detalle-telefono.jpg" width="220" alt="CPU por núcleo, memoria y temperaturas">
+  <img src="apariencia.jpg" width="220" alt="Apariencia y tarjetas">
 </p>
 
 ## Cómo funciona
