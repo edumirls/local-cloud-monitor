@@ -6,8 +6,7 @@ ni servicio adicional en el servidor: si puedes entrar por SSH, la app funciona.
 
 Desarrollada por **edumirls**.
 
-<!-- TODO: agregar capturas de pantalla aquí -->
-<!-- ![Dashboard](docs/screenshot-dashboard.png) -->
+![Dashboard en tablet](docs/screenshots/dashboard-tablet.jpg)
 
 ## Características
 
@@ -29,6 +28,15 @@ Desarrollada por **edumirls**.
 - **Consola SSH integrada** para ejecutar comandos en el servidor desde la app.
 - **Reconexión automática** con espera progresiva si se corta la conexión.
 - Interfaz en español, Material 3, colores dinámicos en Android 12+.
+
+## Capturas
+
+<p>
+  <img src="docs/screenshots/lista-servidores.jpg" width="220" alt="Lista de servidores">
+  <img src="docs/screenshots/nuevo-servidor.jpg" width="220" alt="Agregar un servidor">
+  <img src="docs/screenshots/detalle-telefono.jpg" width="220" alt="CPU por núcleo, memoria y temperaturas">
+  <img src="docs/screenshots/apariencia.jpg" width="220" alt="Apariencia y tarjetas">
+</p>
 
 ## Cómo funciona
 
@@ -60,7 +68,7 @@ hardware y los permisos).
 Requisitos: JDK 17 y Android SDK (compileSdk 37).
 
 ```bash
-git clone <url-de-este-repositorio>
+git clone https://github.com/edumirls/local-cloud-monitor.git
 cd local-cloud-monitor
 ./gradlew assembleDebug
 ```
